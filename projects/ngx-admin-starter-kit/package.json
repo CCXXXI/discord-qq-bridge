@@ -52,7 +52,7 @@
     "nebular-icons": "1.1.0",
     "ng2-completer": "^9.0.1",
     "ng2-smart-table": "^1.7.2",
-    "node-sass": "^4.12.0",
+    "node-sass": "^9.0.0",
     "normalize.css": "6.0.0",
     "pace-js": "1.0.2",
     "roboto-fontface": "0.8.0",
@@ -66,8 +66,8 @@
     "zone.js": "~0.10.2"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "~0.1000.6",
-    "@angular/cli": "^10.0.6",
+    "@angular-devkit/build-angular": "~22.3.2",
+    "@angular/cli": "^22.3.2",
     "@angular/compiler-cli": "^10.0.10",
     "@angular/language-service": "10.0.10",
     "@compodoc/compodoc": "1.0.1",
